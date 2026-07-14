@@ -1,0 +1,52 @@
+// Boligområder i Oslo med representativt stoppested (verifisert mot Enturs
+// nasjonale stoppestedsregister, NSR) og estimert kvadratmeterpris for brukte
+// blokkleiligheter. Prisnivået er et estimat per 4. kvartal 2025 og justeres
+// mot siste SSB-boligprisindeks ved kjøring (se ssb.js).
+
+export const PRICE_BASELINE_QUARTER = "2025K4";
+
+export const areas = [
+  { id: "frogner",      name: "Frogner",       stop: { id: "NSR:StopPlace:58289", name: "Solli",              lat: 59.914768, lon: 10.717914 }, sqmPrice: 110000 },
+  { id: "majorstuen",   name: "Majorstuen",    stop: { id: "NSR:StopPlace:58381", name: "Majorstuen",         lat: 59.929213, lon: 10.71634 },  sqmPrice: 105000 },
+  { id: "vinderen",     name: "Vinderen",      stop: { id: "NSR:StopPlace:58270", name: "Vinderen",           lat: 59.942425, lon: 10.704643 }, sqmPrice: 101000 },
+  { id: "skoyen",       name: "Skøyen",        stop: { id: "NSR:StopPlace:59651", name: "Skøyen stasjon",     lat: 59.922383, lon: 10.678512 }, sqmPrice: 100000 },
+  { id: "bislett",      name: "Bislett",       stop: { id: "NSR:StopPlace:58353", name: "Bislett",            lat: 59.9257,   lon: 10.731151 }, sqmPrice: 99000 },
+  { id: "smestad",      name: "Smestad",       stop: { id: "NSR:StopPlace:58273", name: "Smestad",            lat: 59.937306, lon: 10.684011 }, sqmPrice: 95000 },
+  { id: "grunerlokka",  name: "Grünerløkka",   stop: { id: "NSR:StopPlace:58258", name: "Olaf Ryes plass",    lat: 59.922938, lon: 10.759215 }, sqmPrice: 95000 },
+  { id: "ulleval",      name: "Ullevål",       stop: { id: "NSR:StopPlace:58265", name: "Ullevål stadion",    lat: 59.947956, lon: 10.732505 }, sqmPrice: 92000 },
+  { id: "sagene",       name: "Sagene",        stop: { id: "NSR:StopPlace:59894", name: "Sagene",             lat: 59.937601, lon: 10.750283 }, sqmPrice: 90000 },
+  { id: "torshov",      name: "Torshov",       stop: { id: "NSR:StopPlace:58256", name: "Torshov",            lat: 59.934992, lon: 10.76489 },  sqmPrice: 88000 },
+  { id: "bjolsen",      name: "Bjølsen",       stop: { id: "NSR:StopPlace:6369",  name: "Bjølsen",            lat: 59.942597, lon: 10.759649 }, sqmPrice: 88000 },
+  { id: "gronland",     name: "Grønland",      stop: { id: "NSR:StopPlace:6488",  name: "Grønland",           lat: 59.912806, lon: 10.760162 }, sqmPrice: 88000 },
+  { id: "carlberner",   name: "Carl Berner",   stop: { id: "NSR:StopPlace:58189", name: "Carl Berners plass", lat: 59.926144, lon: 10.7763 },   sqmPrice: 87000 },
+  { id: "toyen",        name: "Tøyen",         stop: { id: "NSR:StopPlace:59604", name: "Tøyen",              lat: 59.915031, lon: 10.776247 }, sqmPrice: 85000 },
+  { id: "ensjo",        name: "Ensjø",         stop: { id: "NSR:StopPlace:59762", name: "Ensjø",              lat: 59.914059, lon: 10.787276 }, sqmPrice: 85000 },
+  { id: "nydalen",      name: "Nydalen",       stop: { id: "NSR:StopPlace:59605", name: "Nydalen",            lat: 59.949063, lon: 10.766848 }, sqmPrice: 85000 },
+  { id: "storo",        name: "Storo",         stop: { id: "NSR:StopPlace:58195", name: "Storo",              lat: 59.94527,  lon: 10.778637 }, sqmPrice: 85000 },
+  { id: "tasen",        name: "Tåsen",         stop: { id: "NSR:StopPlace:59573", name: "Tåsen",              lat: 59.952802, lon: 10.751501 }, sqmPrice: 85000 },
+  { id: "roa",          name: "Røa",           stop: { id: "NSR:StopPlace:59520", name: "Røa",                lat: 59.947382, lon: 10.643027 }, sqmPrice: 85000 },
+  { id: "valerenga",    name: "Vålerenga",     stop: { id: "NSR:StopPlace:6542",  name: "Vålerenga",          lat: 59.908771, lon: 10.78681 },  sqmPrice: 84000 },
+  { id: "loren",        name: "Løren",         stop: { id: "NSR:StopPlace:63284", name: "Løren",              lat: 59.929501, lon: 10.791315 }, sqmPrice: 84000 },
+  { id: "gamlebyen",    name: "Gamlebyen",     stop: { id: "NSR:StopPlace:62016", name: "St. Halvards plass", lat: 59.906124, lon: 10.767868 }, sqmPrice: 82000 },
+  { id: "hasle",        name: "Hasle",         stop: { id: "NSR:StopPlace:58191", name: "Hasle",              lat: 59.923903, lon: 10.793032 }, sqmPrice: 82000 },
+  { id: "grefsen",      name: "Grefsen",       stop: { id: "NSR:StopPlace:59643", name: "Grefsen stasjon",    lat: 59.94168,  lon: 10.78079 },  sqmPrice: 82000 },
+  { id: "sinsen",       name: "Sinsen",        stop: { id: "NSR:StopPlace:61268", name: "Sinsen T",           lat: 59.936978, lon: 10.781837 }, sqmPrice: 80000 },
+  { id: "kjelsas",      name: "Kjelsås",       stop: { id: "NSR:StopPlace:59648", name: "Kjelsås stasjon",    lat: 59.965973, lon: 10.782923 }, sqmPrice: 80000 },
+  { id: "nordstrand",   name: "Nordstrand",    stop: { id: "NSR:StopPlace:58303", name: "Sæter",              lat: 59.860931, lon: 10.799759 }, sqmPrice: 78000 },
+  { id: "helsfyr",      name: "Helsfyr",       stop: { id: "NSR:StopPlace:59516", name: "Helsfyr",            lat: 59.912673, lon: 10.801052 }, sqmPrice: 78000 },
+  { id: "hovseter",     name: "Hovseter",      stop: { id: "NSR:StopPlace:58275", name: "Hovseter",           lat: 59.946404, lon: 10.655462 }, sqmPrice: 75000 },
+  { id: "okern",        name: "Økern",         stop: { id: "NSR:StopPlace:58194", name: "Økern",              lat: 59.928324, lon: 10.806609 }, sqmPrice: 75000 },
+  { id: "bryn",         name: "Bryn",          stop: { id: "NSR:StopPlace:58197", name: "Brynseng",           lat: 59.909427, lon: 10.813497 }, sqmPrice: 72000 },
+  { id: "ryen",         name: "Ryen",          stop: { id: "NSR:StopPlace:58248", name: "Ryen",               lat: 59.895516, lon: 10.804785 }, sqmPrice: 72000 },
+  { id: "manglerud",    name: "Manglerud",     stop: { id: "NSR:StopPlace:58249", name: "Manglerud",          lat: 59.897521, lon: 10.812113 }, sqmPrice: 70000 },
+  { id: "lambertseter", name: "Lambertseter",  stop: { id: "NSR:StopPlace:58245", name: "Lambertseter",       lat: 59.87353,  lon: 10.810273 }, sqmPrice: 70000 },
+  { id: "oppsal",       name: "Oppsal",        stop: { id: "NSR:StopPlace:59575", name: "Oppsal",             lat: 59.892749, lon: 10.840609 }, sqmPrice: 68000 },
+  { id: "bjerke",       name: "Bjerke",        stop: { id: "NSR:StopPlace:6006",  name: "Bjerke",             lat: 59.942629, lon: 10.809544 }, sqmPrice: 66000 },
+  { id: "boler",        name: "Bøler",         stop: { id: "NSR:StopPlace:58225", name: "Bøler",              lat: 59.883942, lon: 10.84475 },  sqmPrice: 65000 },
+  { id: "grorud",       name: "Grorud",        stop: { id: "NSR:StopPlace:58216", name: "Grorud",             lat: 59.961166, lon: 10.882537 }, sqmPrice: 56000 },
+  { id: "mortensrud",   name: "Mortensrud",    stop: { id: "NSR:StopPlace:58228", name: "Mortensrud",         lat: 59.849385, lon: 10.829376 }, sqmPrice: 56000 },
+  { id: "veitvet",      name: "Veitvet",       stop: { id: "NSR:StopPlace:58215", name: "Veitvet",            lat: 59.94491,  lon: 10.845587 }, sqmPrice: 55000 },
+  { id: "holmlia",      name: "Holmlia",       stop: { id: "NSR:StopPlace:59636", name: "Holmlia stasjon",    lat: 59.835054, lon: 10.797136 }, sqmPrice: 55000 },
+  { id: "furuset",      name: "Furuset",       stop: { id: "NSR:StopPlace:58221", name: "Furuset",            lat: 59.940893, lon: 10.897515 }, sqmPrice: 52000 },
+  { id: "stovner",      name: "Stovner",       stop: { id: "NSR:StopPlace:58219", name: "Stovner",            lat: 59.961987, lon: 10.922846 }, sqmPrice: 50000 },
+];

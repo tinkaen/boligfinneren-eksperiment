@@ -1,0 +1,5 @@
+#OS-fil
+.DS_Store
+
+#Avhengigheter 
+node_modules/
