@@ -107,6 +107,16 @@ dev-server-porten (default 5173).
   resten av søket – følg samme mønster ved nye tillegg.
 - Ikke bytt rammeverk eller legg til store avhengigheter uten å spørre
   først.
+- Når du forklarer eller oppsummerer en endring for brukeren (i chatten,
+  ikke i kode): forklar først *hva det betyr for appen* i vanlig språk
+  ("nå viser appen barnehager nær hvert boligområde"), ikke bare hvilke
+  filer eller funksjoner som ble endret. Unngå eller forklar kort teknisk
+  sjargong (API, CORS, "ren funksjon" osv.) i stedet for å bruke det uten
+  forklaring. Tekniske detaljer (filnavn, funksjonsnavn) kan tas med som
+  støtte etterpå, men skal ikke være hovedbudskapet – brukeren er ikke
+  nødvendigvis teknisk. Selve koden, kommentarer og denne fila skal
+  fortsatt være presise og tekniske der det trengs.
+
 
 ## Vanlige utvidelsespunkter
 
