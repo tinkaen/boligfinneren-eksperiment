@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boligfinneren</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <header class="app-header">
+      <h1>🏠 Boligfinneren</h1>
+      <p>Finn boligområder som passer budsjettet ditt – med kort kollektivreise dit du skal.</p>
+    </header>
+
+    <form id="search-form" autocomplete="off">
+      <div class="field field-destination">
+        <label for="destination">Hvor skal du kunne reise til?</label>
+        <input id="destination" type="text" placeholder="F.eks. Jernbanetorget" required>
+        <ul id="suggestions" hidden></ul>
+      </div>
+      <div class="field">
+        <label for="max-minutes">Maks reisetid (min)</label>
+        <input id="max-minutes" type="number" min="1" max="120" value="15" required>
+      </div>
+      <div class="field">
+        <label for="budget">Budsjett (mill. kr)</label>
+        <input id="budget" type="number" min="0.5" max="50" step="0.1" value="6" required>
+      </div>
+      <button type="submit">Finn boligområder</button>
+    </form>
+
+    <p id="status" role="status"></p>
+    <section id="results" aria-live="polite"></section>
+
+    <footer>
+      <p id="price-note"></p>
+      <p>Kvadratmeterpriser er estimater per boligområde og ingen verdivurdering. Rutedata: Entur · Prisindeks: SSB.</p>
+    </footer>
+  </main>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

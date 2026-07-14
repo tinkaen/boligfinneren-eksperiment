@@ -1,0 +1,10 @@
+{
+  "name": "boligfinneren",
+  "version": "1.0.0",
+  "description": "Finn boligområder etter budsjett og maks reisetid med kollektivtransport",
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "test": "node --test \"test/**/*.test.mjs\""
+  }
+}
