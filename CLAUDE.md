@@ -151,7 +151,11 @@ oppgavene på Boligfinneren. Bruk dem fremfor å improvisere:
   avhengigheter uten å spørre.
 - `oppdater-prisbaseline` – oppdatere prisindeks-baseline i `areas.js`/
   `ssb.js`, inkludert avveiningen rundt om `sqmPrice`-anslagene må skaleres.
-
+- `caveman` – ultra-komprimert svarstil (droppe fyllord, artikler, høflighetsfraser)
+  for kortere svar i chatten. Rører ikke kode/kommentarer/commits/PR-tekst, som
+  fortsatt skal skrives normalt. **Auto-aktivert:** denne skal brukes som
+  standard svarstil i chatten uten at brukeren trenger å be om det eksplisitt.
+  Skru av med "stopp caveman" / "normal modus".
 ## Testing
 
 `npm test` kjører `test/logic.test.mjs` med Node sin innebygde testrunner
